@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Computador Rabugento</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="workshop christmas-workshop">
+
+    <div class="snow-layer" id="snowLayer" aria-hidden="true"></div>
+
+    <header class="workshop-sign">
+      <span class="sign-light"></span>
+      <div>
+        <strong>OFICINA DO COMPUTADOR</strong>
+        <small>REPAROS • CAFÉ • MAU HUMOR</small>
+      </div>
+      <span class="sign-light"></span>
+    </header>
+
+    <section class="desk christmas-desk" id="desk">
+
+      <!-- DECORAÇÃO NATALINA -->
+      <div class="christmas-garland" aria-hidden="true">
+        <span>🔴</span><span>🟡</span><span>🟢</span>
+        <span>🔴</span><span>🟡</span><span>🟢</span><span>🔴</span>
+      </div>
+
+      <div class="christmas-tree" aria-label="Árvore de Natal decorada">
+        <span class="tree-star">⭐</span>
+        <span class="tree-top">🎄</span>
+        <span class="tree-trunk"></span>
+        <span class="tree-light light-one"></span>
+        <span class="tree-light light-two"></span>
+        <span class="tree-light light-three"></span>
+        <span class="tree-light light-four"></span>
+      </div>
+
+      <div class="christmas-gifts" aria-hidden="true">
+        <span>🎁</span><span>🎁</span><span>🧦</span>
+      </div>
+
+      <div class="wall-clock">
+        <div class="clock-face">
+          <span class="clock-hand hour"></span>
+          <span class="clock-hand minute"></span>
+          <span class="clock-dot"></span>
+        </div>
+      </div>
+
+      <div class="shelf">
+        <span></span><span></span><span></span>
+        <i></i><i></i><i></i>
+      </div>
+
+      <!-- JANELA NATALINA: NEVE EM PLENO CALOR DE 35 GRAUS -->
+      <div class="christmas-window"
+           aria-label="Janela mostrando neve caindo em um dia de 35 graus">
+
+        <div class="window-curtain curtain-left"></div>
+        <div class="window-curtain curtain-right"></div>
+
+        <div class="window-frame">
+
+          <div class="window-sky">
+
+            <!-- SOL FORTE -->
+            <div class="hot-sun">
+              <span></span>
+            </div>
+
+            <!-- ONDAS DE CALOR -->
+            <div class="heat-haze haze-one"></div>
+            <div class="heat-haze haze-two"></div>
+
+            <!-- NUVENS -->
+            <div class="distant-cloud cloud-one"></div>
+            <div class="distant-cloud cloud-two"></div>
+
+            <!-- NEVE CAINDO DO LADO DE FORA -->
+            <div class="snow-outside" aria-hidden="true">
+              <i></i><i></i><i></i><i></i><i></i><i></i>
+              <i></i><i></i><i></i><i></i><i></i><i></i>
+              <i></i><i></i><i></i><i></i><i></i><i></i>
+            </div>
+
+            <!-- INDICADOR DE TEMPERATURA -->
+            <div class="window-weather">
+              <span class="weather-sun-icon">☀</span>
+              <strong>35°C</strong>
+              <small>CALORÃO!</small>
+            </div>
+
+            <!-- PLAQUINHA -->
+            <div class="window-snow-label">
+              NEVANDO?!
+            </div>
+
+          </div>
+
+          <!-- DIVISÓRIAS DA JANELA -->
+          <div class="window-crossbar vertical"></div>
+          <div class="window-crossbar horizontal"></div>
+
+        </div>
+
+        <!-- PEITORIL -->
+        <div class="window-sill"></div>
+        <div class="window-sill-decoration">🎄</div>
+
+      </div>
+
+      <div class="mug" id="backgroundMug">
+        <div class="mug-handle"></div>
+        <span class="mug-steam"></span>
+      </div>
+
+      <div class="pcb">
+        <div class="chip"></div>
+        <div class="chip small"></div>
+        <div class="trace t1"></div>
+        <div class="trace t2"></div>
+        <div class="cable"></div>
+      </div>
+
+      <!-- COMPUTADOR -->
+      <section class="monitor" id="computer">
+
+        <div class="antennas">
+
+          <div class="antenna left">
+            <div class="arm"></div>
+            <div class="tip"></div>
+          </div>
+
+          <div class="antenna right">
+            <div class="arm"></div>
+            <div class="tip"></div>
+          </div>
+
+        </div>
+
+        <div class="top-vent"></div>
+        <div class="side-plug"></div>
+
+        <div class="chassis">
+
+          <div class="screen-bezel">
+
+            <div class="screen" id="screen">
+
+              <!-- ROSTO ORIGINAL -->
+              <div class="face" id="face" data-mood="normal">
+
+                <div class="brows">
+                  <div class="brow left"></div>
+                  <div class="brow right"></div>
+                </div>
+
+                <div class="eyes">
+
+                  <div class="eye">
+                    <div class="eyelid"></div>
+                    <div class="pupil"></div>
+                  </div>
+
+                  <div class="eye">
+                    <div class="eyelid"></div>
+                    <div class="pupil"></div>
+                  </div>
+
+                </div>
+
+                <div class="eye-bags">
+                  <div class="bag"></div>
+                  <div class="bag"></div>
+                </div>
+
+                <div class="mouth"></div>
+
+                <div class="puff" id="puff">💨</div>
+                <div class="anger-mark" id="angerMark">💢</div>
+
+              </div>
+
+              <div class="speech" id="speech">
+                Não encoste nas minhas coisas...
+              </div>
+
+              <div class="character-effects" id="characterEffects"></div>
+
+              <div class="damage-layer" id="damageLayer"></div>
+              <div class="event-overlay" id="eventOverlay"></div>
+
+              <div class="scanlines"></div>
+              <div class="glitch-bar"></div>
+              <div class="screen-reflection"></div>
+
+              <div class="screen-status" id="systemStatus">
+                SISTEMA OPERACIONAL
+              </div>
+
+            </div>
+
+          </div>
+
+          <aside class="side-panel">
+
+            <div class="gauges">
+
+              <div class="gauge">
+                <span class="gauge-label">CPU</span>
+                <span class="needle" id="cpuNeedle"></span>
+              </div>
+
+              <div class="gauge">
+                <span class="gauge-label">TEMP</span>
+                <span class="needle" id="tempNeedle"></span>
+              </div>
+
+            </div>
+
+            <div class="leds">
+              <span class="led red blink"></span>
+              <span class="led yellow"></span>
+              <span class="led green"></span>
+            </div>
+
+            <div class="side-label">
+              SYSTEM<br>MONITOR
+            </div>
+
+            <div class="energy-meter">
+              <span>ENERGIA</span>
+              <div class="meter-track">
+                <i id="energyBar"></i>
+              </div>
+              <b id="energyValue">78%</b>
+            </div>
+
+            <div class="energy-meter">
+              <span>HUMOR</span>
+              <div class="meter-track">
+                <i id="humorBar"></i>
+              </div>
+              <b id="humorValue">55%</b>
+            </div>
+
+            <div class="energy-meter">
+              <span>IRRITAÇÃO</span>
+              <div class="meter-track">
+                <i id="angerBar"></i>
+              </div>
+              <b id="angerValue">20%</b>
+            </div>
+
+          </aside>
+
+        </div>
+
+        <div class="bottom-panel">
+
+          <div class="speaker">
+            <span></span><span></span><span></span>
+            <span></span><span></span><span></span>
+            <span></span><span></span><span></span>
+          </div>
+
+          <div class="character-actions">
+
+            <button class="icon-action"
+                    data-action="talk"
+                    title="Conversar">💬</button>
+
+            <button class="icon-action"
+                    data-action="poke"
+                    title="Cutucar">👆</button>
+
+            <button class="icon-action"
+                    data-action="pet"
+                    title="Fazer carinho">✋</button>
+
+            <button class="icon-action"
+                    data-action="coffee"
+                    title="Oferecer café">☕</button>
+
+            <button class="icon-action"
+                    data-action="music"
+                    title="Tocar música">♫</button>
+
+            <button class="icon-action"
+                    data-action="sleep"
+                    title="Deixar descansar">💤</button>
+
+          </div>
+
+          <div class="controls">
+            <div class="knob"></div>
+            <button class="power-switch"
+                    id="powerSwitch"
+                    title="Ligar ou desligar"></button>
+          </div>
+
+        </div>
+
+        <div class="monitor-brand">
+          CHATA-TRONIC 1987
+        </div>
+
+        <!-- CAMADA DAS ROUPAS PENDURADAS -->
+        <div class="hanging-clothes-layer"
+             id="hangingClothesLayer"></div>
+
+      </section>
+
+      <!-- OBJETOS ORIGINAIS -->
+      <div class="loose-item paper"
+           data-toy="paper"
+           title="Papel">📄</div>
+
+      <div class="loose-item wrench"
+           data-toy="wrench"
+           title="Chave inglesa">🔧</div>
+
+      <div class="loose-item bolt"
+           data-toy="bolt"
+           title="Parafuso">🔩</div>
+
+      <div class="loose-item ball"
+           data-toy="ball"
+           title="Bola">🏀</div>
+
+      <div class="loose-item sponge"
+           data-toy="sponge"
+           title="Esponja">🧽</div>
+
+      <div class="loose-item coffee"
+           data-toy="mug"
+           title="Caneca">☕</div>
+
+      <!-- OBJETOS ADICIONAIS -->
+      <div class="loose-item extra-item"
+           data-toy="apple"
+           title="Maçã">🍎</div>
+
+      <div class="loose-item extra-item"
+           data-toy="floppy"
+           title="Disquete">💾</div>
+
+      <div class="loose-item extra-item"
+           data-toy="duck"
+           title="Patinho">🦆</div>
+
+      <div class="loose-item extra-item"
+           data-toy="hammer"
+           title="Martelinho">🔨</div>
+
+      <div class="loose-item extra-item"
+           data-toy="spray"
+           title="Spray de limpeza">🧴</div>
+
+      <div class="loose-item extra-item"
+           data-toy="battery"
+           title="Bateria">🔋</div>
+
+      <!-- CUECAS -->
+      <div class="loose-item extra-item clothing-item"
+           data-toy="boxerBlue"
+           title="Cueca boxer azul">
+
+        <svg class="garment-icon" viewBox="0 0 64 52">
+          <path d="M9 5 H55 L51 43 Q50 47 45 47 H37 L32 29 L27 47 H19 Q14 47 13 43 Z"
+                fill="#3679bc"
+                stroke="#173d68"
+                stroke-width="2.5"/>
+
+          <path d="M9 5 H55 V14 H9 Z"
+                fill="#dce8f2"
+                stroke="#173d68"
+                stroke-width="2"/>
+
+          <path d="M32 14 V29"
+                stroke="#173d68"
+                stroke-width="2"/>
+        </svg>
+
+      </div>
+
+      <div class="loose-item extra-item clothing-item"
+           data-toy="boxerRed"
+           title="Cueca boxer vermelha">
+
+        <svg class="garment-icon" viewBox="0 0 64 52">
+          <path d="M9 5 H55 L51 43 Q50 47 45 47 H37 L32 29 L27 47 H19 Q14 47 13 43 Z"
+                fill="#c64b4b"
+                stroke="#772b30"
+                stroke-width="2.5"/>
+
+          <path d="M9 5 H55 V14 H9 Z"
+                fill="#f0d8d2"
+                stroke="#772b30"
+                stroke-width="2"/>
+
+          <path d="M32 14 V29"
+                stroke="#772b30"
+                stroke-width="2"/>
+        </svg>
+
+      </div>
+
+      <!-- CALCINHAS -->
+      <div class="loose-item extra-item clothing-item"
+           data-toy="pantyPink"
+           title="Calcinha rosa">
+
+        <svg class="garment-icon" viewBox="0 0 64 52">
+          <path d="M8 8 H56 L49 24 L43 44 H21 L15 24 Z"
+                fill="#e78cb4"
+                stroke="#a74676"
+                stroke-width="2.5"/>
+
+          <path d="M8 8 Q32 18 56 8"
+                fill="none"
+                stroke="#f8d6e7"
+                stroke-width="4"/>
+
+          <path d="M21 44 Q32 33 43 44"
+                fill="none"
+                stroke="#a74676"
+                stroke-width="2"/>
+
+          <path d="M32 15 V36"
+                stroke="#f8c4dc"
+                stroke-width="2"/>
+        </svg>
+
+      </div>
+
+      <div class="loose-item extra-item clothing-item"
+           data-toy="pantyPurple"
+           title="Calcinha lilás">
+
+        <svg class="garment-icon" viewBox="0 0 64 52">
+          <path d="M8 8 H56 L49 24 L43 44 H21 L15 24 Z"
+                fill="#9876c9"
+                stroke="#5a4189"
+                stroke-width="2.5"/>
+
+          <path d="M8 8 Q32 18 56 8"
+                fill="none"
+                stroke="#e2d4fa"
+                stroke-width="4"/>
+
+          <path d="M21 44 Q32 33 43 44"
+                fill="none"
+                stroke="#5a4189"
+                stroke-width="2"/>
+
+          <path d="M32 15 V36"
+                stroke="#d8c5fa"
+                stroke-width="2"/>
+        </svg>
+
+      </div>
+
+      <!-- SUTIÃS -->
+      <div class="loose-item extra-item clothing-item"
+           data-toy="braLilac"
+           title="Sutiã lilás">
+
+        <svg class="garment-icon" viewBox="0 0 64 52">
+          <path d="M9 7 L17 7 L23 21 Q32 12 41 21 L47 7 H55 L53 36 H11 Z"
+                fill="#ad88d6"
+                stroke="#62458b"
+                stroke-width="2.5"/>
+
+          <path d="M11 36 Q18 15 27 31 Q32 37 37 31 Q46 15 53 36"
+                fill="#d8c4ef"
+                stroke="#62458b"
+                stroke-width="2"/>
+
+          <path d="M17 7 L23 21 M47 7 L41 21"
+                stroke="#62458b"
+                stroke-width="2.5"
+                fill="none"/>
+
+          <path d="M29 31 H35"
+                stroke="#62458b"
+                stroke-width="2"/>
+        </svg>
+
+      </div>
+
+      <div class="loose-item extra-item clothing-item"
+           data-toy="braTeal"
+           title="Sutiã verde-água">
+
+        <svg class="garment-icon" viewBox="0 0 64 52">
+          <path d="M9 7 L17 7 L23 21 Q32 12 41 21 L47 7 H55 L53 36 H11 Z"
+                fill="#55aaa3"
+                stroke="#286c68"
+                stroke-width="2.5"/>
+
+          <path d="M11 36 Q18 15 27 31 Q32 37 37 31 Q46 15 53 36"
+                fill="#a9ded5"
+                stroke="#286c68"
+                stroke-width="2"/>
+
+          <path d="M17 7 L23 21 M47 7 L41 21"
+                stroke="#286c68"
+                stroke-width="2.5"
+                fill="none"/>
+
+          <path d="M29 31 H35"
+                stroke="#286c68"
+                stroke-width="2"/>
+        </svg>
+
+      </div>
+
+      <div class="post-it" id="postIt">
+        NÃO<br>TOQUE!
+      </div>
+
+      <div class="candy-cane-decoration"
+           aria-hidden="true">🍬</div>
+
+      <div class="desk-front"></div>
+
+    </section>
+
+    <footer class="workshop-footer">
+      <span>ARRASTE OS OBJETOS E JOGUE NO COMPUTADOR</span>
+      <span id="clock">00:00:00</span>
+    </footer>
+
+    <div class="event-log" id="eventLog">
+      <span class="log-title">REGISTRO DO SISTEMA</span>
+      <p>Computador inicializado. Humor instável.</p>
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
